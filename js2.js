@@ -1,0 +1,12 @@
+let number =-5;
+ 
+if(number > 0){
+       console.log(number +"is a positive number")
+}
+else if(number < 0){
+       console.log(number +"is a negative number")
+}
+else{
+    console.log("the number is Zero")
+}
+
